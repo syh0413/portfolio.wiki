@@ -13,5 +13,5 @@ update : tag : update
 .
 
 
-resultType = "";<br/>
+resultType = "";
 select 문 실행결과를 담을 
