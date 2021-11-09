@@ -1,6 +1,6 @@
 추가중...
 
-.
+<br/>
 
 select : tag : select
 
@@ -10,8 +10,8 @@ delete : tag : delete
 
 update : tag : update
 
-.
+<br/>
 
 
-resultType = "";
+resultType = "";<br/>
 select 문 실행결과를 담을 
