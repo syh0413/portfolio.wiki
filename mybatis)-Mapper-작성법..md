@@ -2,13 +2,10 @@
 
 <br/>
 
-select : tag : select
-
-insert : tag : insert
-
-delete : tag : delete
-
-update : tag : update
+select : tag : select<br/>
+insert : tag : insert<br/>
+delete : tag : delete<br/>
+update : tag : update<br/>
 
 <br/>
 
