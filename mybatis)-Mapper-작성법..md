@@ -26,4 +26,11 @@ column에 대응하는 setter가 존재하지 안흔 경우 해당 cloumn의 값
 <br/>
 <br/>
 paameterType 속성.
-자바에서 String 값이 들어올거란걸 인지시켜주고, 쿼리에서 자바에서 보낸 #{요거}를 사용한다.
+자바에서 String 값이 들어올거란걸 인지시켜주고, 쿼리에서 자바에서 보낸 #{요거}를 사용한다.<br/>
+<br/>
+<br/>
+SqlSession : 개발자가 작성한 SQL문을 호출해주는 기능을 해준다고 생각하면 된다.<br/>
+SqlSessionFactoryBuilder : MyBatis 설정 파일을 바탕으로 SqlSessionFactory를 생성한다.<br/>
+SqlSessionFactory : SqlSession을 생성한다.<br/>
+SqlSession : 핵심적인 역할을 하는 클래스로서 SQL 실행이다 트랙잭션 관리를 실행한다. SqlSession 오브젝트는 Thread-Safe 하지 않으므로 thread마다 필요에 따라 생성한다.<br/>
+Mapping 파일(user.xml) : SQL문과 OR Mapping을 설정한다.<br/>
