@@ -23,3 +23,7 @@ alias 는 MyBatis의 설정 파일에서 설정함.<br/>
 MyBatis는 SELECT 결과를 저장하기 위해 resultType에 지정된 class의 인스턴스를 생성.<br/>
 그 후 각 column에 대응하는 setter를 호출.<br/>
 column에 대응하는 setter가 존재하지 안흔 경우 해당 cloumn의 값은 객체에 저장되지 않게 됨.<br/>
+<br/>
+<br/>
+paameterType 속성.
+자바에서 String 값이 들어올거란걸 인지시켜주고, 쿼리에서 자바에서 보낸 #{요거}를 사용한다.
