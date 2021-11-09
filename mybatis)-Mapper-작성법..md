@@ -1,7 +1,7 @@
 추가중...
 
 
-select : tag : select
-insert : tag : insert
-delete : tag : delete
-update : tag : update
+select : tag : select/n
+insert : tag : insert/n
+delete : tag : delete/n
+update : tag : update/n
