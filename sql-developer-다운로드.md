@@ -1,0 +1,1 @@
+오라클 홈-서포트-sw다운-developer tool-sql developer-Windows 64-bit with JDK 8 included
